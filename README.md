@@ -41,4 +41,6 @@ Gera hashes de senha no formato {SHA} (SHA-1 em Base64) a partir de uma senha in
 ### merge_pdfs.py
 Une múltiplos arquivos PDF em um único documento, mantendo a ordem dos arquivos informados na execução.
 
+### ordena-ip.sh
+Recebe uma lista de IPs, converte para decimal, ordena numericamente e converte de volta para IP
 
